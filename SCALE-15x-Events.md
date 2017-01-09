@@ -3,11 +3,9 @@ Thursday Events
 
 -   Southern California PostgreSQL Days (2 rooms)
 -   Apache BigTop
--   Speaker Training Seminar
--   Ubucon
--   Chef Training
--   Greater LA Drupal Camp
--   Yocto Developer Day
+-   Ignite Talk Schedule
+-   Ubucon (2 rooms)
+-   Container Day
 
 Friday Events
 -------------
