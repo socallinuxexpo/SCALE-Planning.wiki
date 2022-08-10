@@ -1,1 +1,5 @@
-Welcome to the SCALE-Planning wiki!
+This is a collection of docs on running the conference and generally being involved.
+
+# How-Tos
+
+* [How to review CFPs](https://github.com/socallinuxexpo/SCALE-Planning/wiki/How-to-review-CFPs)
