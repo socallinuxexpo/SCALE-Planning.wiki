@@ -3,3 +3,4 @@ This is a collection of docs on running the conference and generally being invol
 # How-Tos
 
 * [How to review CFPs](https://github.com/socallinuxexpo/SCALE-Planning/wiki/How-to-review-CFPs)
+* [How to invite keynotes](https://github.com/socallinuxexpo/SCALE-Planning/wiki/How-to-invite-keynotes)
