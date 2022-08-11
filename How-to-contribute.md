@@ -13,4 +13,4 @@ Filling out that form will allow our volunteer coordinator to reach out and get 
 
 # Get more involved!
 
-Volunteering to help out at the show not enough? Our Track Leads are always looking for help reviewing talk proposals! Our Committee Chairs are always looking for new members to help them prepare throughout the year! You can reach out to a specific committee chair or to staff at socallinuxexpo.org if one of these strikes your fancy.
+Volunteering to help out at the show not enough? Our Track Leads are always looking for help reviewing talk proposals! Our Committee Chairs are always looking for new members to help them prepare throughout the year! You can reach out to a specific committee chair or to staff at socallinuxexpo.org if one of these strikes your fancy. Check out the [list of committees](https://github.com/socallinuxexpo/SCALE-Planning/wiki/Conference-Committees) to see what areas are available.
