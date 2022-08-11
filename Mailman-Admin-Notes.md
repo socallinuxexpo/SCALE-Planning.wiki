@@ -10,7 +10,7 @@ Initial <list> password:
 Put the password in Bitwarden (coming soon).
 
 Then log into the admin interface for it:
-https://lists.linuxfests.org/cgi-bin/mailman/admin/<list>
+https://lists.linuxfests.org/cgi-bin/mailman/admin/<list&gt;
 
 The following settings are recommended:
 
