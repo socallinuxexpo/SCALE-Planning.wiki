@@ -5,6 +5,7 @@ This is a collection of docs on running the conference and generally being invol
 * [How to contribute](https://github.com/socallinuxexpo/SCALE-Planning/wiki/How-to-contribute)
 * [How to review CFPs](https://github.com/socallinuxexpo/SCALE-Planning/wiki/How-to-review-CFPs)
 * [How to invite keynotes](https://github.com/socallinuxexpo/SCALE-Planning/wiki/How-to-invite-keynotes)
+* [Mailman Admin Notes](https://github.com/socallinuxexpo/SCALE-Planning/wiki/Mailman-Admin-Notes)
 
 # Communication
 In good Linux tradition, most SCaLE coordination happens on mailing lists but there are other ways to engage with the conference as well. This is a non-comprehensive list.
