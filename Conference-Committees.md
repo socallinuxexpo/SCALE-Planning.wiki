@@ -1,23 +1,39 @@
-Technical Committee (Networking)
+Much of the work of putting on SCaLE is broken down into committees each led by a chairperson. See below (soon) for a description of what each committee does. If you want to get involved, reach out to the chair of that committee.
 
-Infrastructure Committee (Online Services)
+### Technical Committee (Networking)
+Chair: Owen DeLong
 
-Program Committee (Speakers)
+### Infrastructure Committee (Online Services)
+Chair: Phil Dibowitz
 
-Volunteer Coordination
+### Program Committee (Speakers)
+Chair: KC Braunschweig
 
-Registration and Operations
+This committee is primarily responsible for running the Call For Papers (CFP) process to recruit speakers for the conference, review their submissions and ultimately set the talk schedule. Members of this committee are the track leads for each of the conference talk tracks along with others who help with reviewing CFP submissions. 
 
-Audio/Visual (AV)
+### Volunteer Coordination
+Chair: Phillip Banks
 
-Publicity (PR)
+### Registration and Operations
+Chair: Lei Zhang
 
-Diversity & Safety
+### Audio/Visual (AV)
+Chair: Michael Proctor-Smith
 
-Training Programs
+### Publicity (PR)
+Chair: Hannah Anderson
 
-Community/DotOrg
+### Diversity & Safety
+Chair: Phil Dibowitz
 
-Arts
+### Training Programs
+Chair: Orv Beach
 
-Special Activities
+### Community/DotOrg
+Chair: Hriday Balachandran
+
+### Arts
+Chair: Joshua Andler
+
+### Special Activities
+Chair: Luis Hernandez
