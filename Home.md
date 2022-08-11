@@ -14,19 +14,19 @@ In good Linux tradition, most SCaLE coordination happens on mailing lists but th
 * [`scale-cfp-reviewers`](https://lists.linuxfests.org/cgi-bin/mailman/listinfo/scale-cfp-reviewers) - Program Committee members and people actively involved in the CFP review process.
 * [`scale-chairs`](https://lists.linuxfests.org/cgi-bin/mailman/listinfo/scale-chairs) - Private list for conference committee chairs.
 * [`scale-infra`](https://lists.linuxfests.org/cgi-bin/mailman/listinfo/scale-infra) - Infrastructure Committee members
-* `scale-av`
-* `scale-community`
-* `scale-design`
-* `scale-kids`
-* `scale-pr`
-* `scale-training`
-* `scale-webdev`
+* `scale-av` - For the AV team
+* `scale-community` - For planning dot-org booths
+* `scale-design` - For the design team
+* `scale-kids` - For planning the SCALE Kids track
+* `scale-pr` - For the PR team
+* `scale-training` - For planning the training tracks
+* `scale-webdev` - For the web development team
 
 **Slack**
 
-[`scale-conf.slack.com`](https://scale-conf.slack.com/) - You need an invite from one of the chairs to join
+[`scale-conf.slack.com`](https://scale-conf.slack.com/) - You need an invite from one of the chairs to join.
 
 **Discord**
 
-There’s an unofficial scale discord created by attendees during COVID to share the scale love while we were on hiatus. 
+* *Alt.SCALE* - An **unofficial** scale discord created by attendees during COVID to share the scale love while we were on hiatus. You can join with [this link](https://discord.gg/6qdUWN4yET). Note that no planning does/should happen here, this is purely for attendees to chat.
 
