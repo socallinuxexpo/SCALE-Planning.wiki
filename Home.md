@@ -15,13 +15,13 @@ In good Linux tradition, most SCaLE coordination happens on mailing lists but th
 * [`scale-cfp-reviewers`](https://lists.linuxfests.org/cgi-bin/mailman/listinfo/scale-cfp-reviewers) - Program Committee members and people actively involved in the CFP review process.
 * [`scale-chairs`](https://lists.linuxfests.org/cgi-bin/mailman/listinfo/scale-chairs) - Private list for conference committee chairs.
 * [`scale-infra`](https://lists.linuxfests.org/cgi-bin/mailman/listinfo/scale-infra) - Infrastructure Committee members
-* `scale-av` - For the AV team
-* `scale-community` - For planning dot-org booths
-* `scale-design` - For the design team
-* `scale-kids` - For planning the SCALE Kids track
-* `scale-pr` - For the PR team
-* `scale-training` - For planning the training tracks
-* `scale-webdev` - For the web development team
+* [`scale-av`](https://lists.linuxfests.org/cgi-bin/mailman/listinfo/scale-av) - For the AV team
+* [`scale-community`](https://lists.linuxfests.org/cgi-bin/mailman/listinfo/scale-community) - For planning dot-org booths
+* [`scale-design`](https://lists.linuxfests.org/cgi-bin/mailman/listinfo/scale-design) - For the design team
+* [`scale-kids`](https://lists.linuxfests.org/cgi-bin/mailman/listinfo/scale-kids) - For planning the SCALE Kids track
+* [`scale-pr`](https://lists.linuxfests.org/cgi-bin/mailman/listinfo/scale-pr) - For the PR team
+* [`scale-training`](https://lists.linuxfests.org/cgi-bin/mailman/listinfo/scale-training) - For planning the training tracks
+* [`scale-webdev`](https://lists.linuxfests.org/cgi-bin/mailman/listinfo/scale-webdev) - For the web development team
 
 **Slack**
 
