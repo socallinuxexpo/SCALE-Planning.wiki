@@ -21,7 +21,7 @@ Under "General"
 
 Under "Privacy options" -> "Sender Filters"
 * `dmarc_moderation_action` (NOT to be confused with `from_is_list`) - `Munge From`
-  * This will prevent problems with subscribers whose domain have a script DMARC policy
+  * This will prevent problems with subscribers whose domain have a strict DMARC policy
 * `dmarc_quarantine_moderation_action` - `yes`
 * `dmarc_none_moderation_action` - `no`
 
