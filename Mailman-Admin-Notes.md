@@ -7,6 +7,8 @@ $ sudo /usr/lib/mailman/bin/newlist <list> <admin-user-email>
 Initial <list> password:
 ```
 
+You will need to add the list [to Chef](https://github.com/socallinuxexpo/scale-chef/blob/master/cookbooks/scale_mailman/attributes/default.rb).
+
 Put the password in Bitwarden (coming soon).
 
 Then log into the admin interface for it:
