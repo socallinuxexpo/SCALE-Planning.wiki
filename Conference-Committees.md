@@ -9,9 +9,8 @@ Phil Dibowitz (Chair), Davide Cavalca, Bryan Wann, Marcin Sawicki, Naomi Reeves
 ### Program Committee (Speakers)
 KC Braunschweig (Chair)
 * Cloud Native Track: Josh Berkus (Lead) , Guinevere Saenger, Steve Wong
-* PostgreSQL Track: Mark Wong, Gabrielle, Joe Conway
-* MySQL Track: David Stokes
-* DevOpsDayLA: Ilan Rabinovitch, Bryna Kirzner, Murriel Perez-McCabe, Jordan Schwartz, Joemar Gonzalez, Tony Fatouros, Omar Alva
+* PostgreSQL Day LA: Mark Wong
+* DevOps Day LA:
 * Open Government Track: Mark Roden
 * Open Medical Track: Mark Roden
 * Open Data Track: Mark Roden
@@ -19,6 +18,11 @@ KC Braunschweig (Chair)
 * Security Track: Don Thomas
 * Systems and Infrastructure Track: Alan Willis (Lead), Naomi Reeves
 * Developer Track: Chris Smith
+* Embedded Track: Tom King
+* Home Automation / IoT Track: Alan Willis
+* Kernel & low-level systems Track: Anita Zhang (Lead), Davide Cavalca
+* SCaLE The Next Generation: Luis Hernandez (Lead), Ashton Perez
+* Open Source Career Day: Lori Barfield
 * BoF Coordinator: der hans
 
 This committee is primarily responsible for running the Call For Papers (CFP) process to recruit speakers for the conference, review their submissions and ultimately set the talk schedule. Members of this committee are the track leads for each of the conference talk tracks along with others who help with reviewing CFP submissions. 
