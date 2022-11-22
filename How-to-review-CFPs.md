@@ -2,11 +2,11 @@ Head to https://www.socallinuxexpo.org/user/
 
 Create an account if you don't already have one and log in.
 
-If you are logged in, there should be a "Reviewer" section on the left. If not, you don't have reviewer access yet, let Ilan know to fix your account.
+If you are logged in, there should be a `Reviewer` section on the left. If not, you don't have reviewer access yet, let Ilan know to fix your account.
 
 # Getting to the proposals
 
-Once you have the Reviewer section, you want `Presentations Filtered`.
+Once you have the `Reviewer` section, you want `Presentations Filtered`.
 
 *Be sure to change the SCALE event to be the current year* (20x as of writing)!!! You must do this each time. It will likely default you to an older conference which is over and so voting on those isn’t useful.
 
