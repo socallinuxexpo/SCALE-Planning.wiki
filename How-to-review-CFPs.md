@@ -8,7 +8,7 @@ If you are logged in, there should be a `Reviewer` section on the left. If not, 
 
 Once you have the `Reviewer` section, you want `Presentations Filtered`.
 
-*Be sure to change the SCALE event to be the current year* (20x as of writing)!!! You must do this each time. It will likely default you to an older conference which is over and so voting on those isn’t useful.
+*Be sure to change the SCALE event to be the current year* (20x as of writing) and click Apply! You must do this each time. It will likely default you to an older conference which is over and so voting on those isn’t useful.
 
 If you want to narrow to specific topics, feel free to do so, but it’s recommended you be broad here even if you have a specific track since people mis-categorize a lot.
 
