@@ -23,6 +23,7 @@ In good Linux tradition, most SCaLE coordination happens on mailing lists but th
 * [`scale-pr`](https://lists.linuxfests.org/cgi-bin/mailman/listinfo/scale-pr) - For the PR team
 * [`scale-training`](https://lists.linuxfests.org/cgi-bin/mailman/listinfo/scale-training) - For planning the training tracks
 * [`scale-webdev`](https://lists.linuxfests.org/cgi-bin/mailman/listinfo/scale-webdev) - For the web development team
+* [`tech`](https://lists.linuxfests.org/cgi-bin/mailman/listinfo/tech) - For the tech/network team
 
 **Slack**
 
