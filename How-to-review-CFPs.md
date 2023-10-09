@@ -20,3 +20,9 @@ On each talk:
 * Try to add a comment - just something on why you voted that many stars, to help add context for talks that may, for example, have 2 5-stars and 2 1-stars.
 * Add a comment if you know someone is a great speaker, if a talk seems like it should be moved to a different Topic.
 * Pay close attention if there are notes in the Message to Reviewers section as the speaker specifically added that note for your benefit.
+* Track leads - 
+
+# Making the schedule
+* After everyone on the Program Committee has had time to vote for individual talks, the chairs will start to solidify the schedule which determines how many slots are available for each track. 
+* The track leads will fill in those slots to create a proposed schedule for the track (typically 5-7 talks + 1 reserve depending on the days).
+* The Program Committee will meet to review the proposed schedules and finalize selection before notifications to speakers.
