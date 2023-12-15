@@ -28,5 +28,5 @@ If you have any questions, please don't hesitate to ask.
 Thanks,
 - {you}
 
-[1] https://www.socallinuxexpo.org/scale/19x
+[1] https://www.socallinuxexpo.org/
 ```
