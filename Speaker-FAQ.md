@@ -52,7 +52,7 @@ Yes, the tool allows you to add multiple speakers. Each one will need to create 
 
 We accept talks in combination with the speaker giving them, so we do not guarantee that an accepted talk will be kept on the schedule with a speaker other than the one proposed. Reach out to us ([cfp@socallinuxexpo.org](mailto:cfp@socallinuxexpo.org)) as soon as you can if you need to make a change.
 
-**How is the talk Q&A handled in-room?
+**How is the talk Q&A handled in-room?**
 
 Each room has a proctor with a handheld microphone to pass to people asking questions (or repeat the question if necessary) which will help the speaker hear the question and also ensures the question is picked up on the recording.
 
