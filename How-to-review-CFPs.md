@@ -8,7 +8,7 @@ If you are logged in, there should be a `Reviewer` section on the left. If not, 
 
 Once you have the `Reviewer` section, you want `Presentations Filtered` because in this view you can sort by Topic (track).
 
-*Be sure to change the SCALE event to be the current year* (21x as of writing) and click Apply! You must do this each time. It will likely default you to an older conference which is over and so voting on those isn’t useful.
+*Be sure to change the SCALE event to be the current year* (22x as of writing) and click Apply! You must do this each time. It will likely default you to an older conference which is over and so voting on those isn’t useful.
 
 Getting started:
 * You're likely to start with the Topic(s) you know best but plan to review most/all Topics if you can. More votes yield better opinions and better results. Also, people mis-categorize a lot so you can help catch talks that should be moved to a different Topic.
