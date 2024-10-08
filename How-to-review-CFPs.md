@@ -2,7 +2,7 @@ Head to https://www.socallinuxexpo.org/user/
 
 Create an account if you don't already have one and log in.
 
-If you are logged in, there should be a `Reviewer` section on the left. If not, you don't have reviewer access yet, let Ilan know to fix your account.
+If you are logged in, there should be a `Reviewer` section on the left. If not, you don't have reviewer access yet, let KC know to fix your account.
 
 # Getting to the proposals
 
