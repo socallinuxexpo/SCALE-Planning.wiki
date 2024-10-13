@@ -1,3 +1,5 @@
+# Logging in / Creating an Account
+
 Head to https://www.socallinuxexpo.org/user/
 
 Create an account if you don't already have one and log in.
@@ -22,6 +24,7 @@ On each talk:
 * Pay close attention if there are notes in the Message to Reviewers section as the speaker specifically added that note for your benefit.
 
 # Making the schedule
+
 * After everyone on the Program Committee has had time to vote for individual talks, the chairs will start to solidify the schedule which determines how many slots are available for each track. 
 * The track leads will fill in those slots to create a proposed schedule for the track (typically 5-7 talks + 2 reserve depending on the days).
 * The Program Committee will meet to review the proposed schedules and finalize selection before notifications to speakers.
