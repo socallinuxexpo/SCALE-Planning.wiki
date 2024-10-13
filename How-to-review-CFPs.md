@@ -6,7 +6,7 @@ If you are logged in, there should be a `Reviewer` section on the left. If not, 
 
 # Getting to the proposals
 
-Once you have the `Reviewer` section, you want `Presentations Filtered` because in this view you can sort by Topic (track).
+Once you have the `Reviewer` section, you want [Presentations Filtered](https://www.socallinuxexpo.org/presentations-filtered) because in this view you can sort by Topic (track).
 
 *Be sure to change the SCALE event to be the current year* (22x as of writing) and click Apply! You must do this each time. It will likely default you to an older conference which is over and so voting on those isn’t useful.
 
