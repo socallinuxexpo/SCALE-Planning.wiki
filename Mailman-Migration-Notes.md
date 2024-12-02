@@ -3,6 +3,7 @@
 
 Then...
 ```bash
+# you can get the list of lists by `ls /var/lib/mailman/lists |xargs` on the old box
 lists='...'
 # Create lists
 
