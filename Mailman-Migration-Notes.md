@@ -2,7 +2,7 @@
 * grab list archives in /var/lib/mailman/archives from old box
 
 Then...
-```
+```bash
 lists='...'
 # Create lists
 
