@@ -1,6 +1,8 @@
-# grab list configs in /var/lib/mailman/lists from old box
-# grab list archives in /var/lib/mailman/archives from old box
+* grab list configs in /var/lib/mailman/lists from old box
+* grab list archives in /var/lib/mailman/archives from old box
 
+Then...
+```
 lists='...'
 # Create lists
 
@@ -14,3 +16,4 @@ for list in $lists; do
   # required one-time full-text index (incremental updates are done by crons)
   mailman-web update_index_one_list $list@lists2.socallinuxexpo.org
 done
+```
