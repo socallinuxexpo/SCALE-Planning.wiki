@@ -5,10 +5,16 @@ Then...
 ```bash
 # you can get the list of lists by `ls /var/lib/mailman/lists |xargs` on the old box
 lists='...'
+
 # Create lists
+for list in $lists; do
+  mailman3 create -N $list@lists2.socallinuxexpo.org
+done
 
 # Import configs
-
+for list in $lists; do
+  mailman3 import21 $list@lists2.socallinuxexpo.org /tmp/lists/$list/config.pck
+done
 
 # import mail archives
 for list in $lists; do
