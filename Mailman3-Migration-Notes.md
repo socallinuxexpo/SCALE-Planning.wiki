@@ -28,11 +28,8 @@ for list in $lists; do
   mailman-web hyperkitty_import -l $list@$domain /tmp/archives/private/${list}.mbox/${list}.mbox
 done
 
-for list in $lists; do
-  # required one-time full-text index (incremental updates are done by crons)
-  echo "Indexing archives for $list"
-  mailman-web update_index_one_list $list@$domain
-done
+# build indexes
+mailman-web rebuild_index
 ```
 
 # Wiping out lists and archives
