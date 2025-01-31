@@ -39,9 +39,9 @@ To do the initial migration from scratch, you can wipe out the lists with:
 ```bash
 # assuming $lists and $domain populated as above
 
-for list in $lists; do
+for list in $(mailman3 lists) do
   echo "Removing $list"
-  mailman3 remove $list@$domain
+  mailman3 remove $list
 done
 ```
 
