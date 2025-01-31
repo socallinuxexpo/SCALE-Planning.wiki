@@ -45,4 +45,4 @@ for list in $lists; do
 done
 ```
 
-Then go to [the django admin](https://lists2.socallinuxexpo.org/admin/hyperkitty/mailinglist/) page, and delete the lists from there to remove the archives. Do everything except -chairs and -planning first to prevent timeouts, then do -planning and -chairs individually.
+Then go to [the django admin](https://lists2.socallinuxexpo.org/admin/hyperkitty/mailinglist/) page, and delete the lists from there to remove the archives. Do everything except `-chairs`, `-tech`, and `-planning` first to prevent timeouts, then do each of those individually.
