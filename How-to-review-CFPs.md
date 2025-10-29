@@ -8,6 +8,8 @@ Head to https://www.socallinuxexpo.org/user/
 
 Once you are logged in you will be redirected to your profile page (URL https://www.socallinuxexpo.org/user/$YOUR_USER_ID)
 
+If you log in to the wrong account and need to log out, go directly to: https://www.socallinuxexpo.org/user/logout
+
 # Roles
 There are 3 roles in the system:
 1. Authenticated user (i.e. Speaker)
