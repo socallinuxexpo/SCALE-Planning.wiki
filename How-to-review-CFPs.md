@@ -14,8 +14,8 @@ There are 3 roles in the system:
 2. Reviewer
 3. Administrator
 
-When logged in on your profile page, if you are a Reviewer you will see Drupal administration links at the top of the page like this:
-<img width="615" height="319" alt="drupal header" src="https://github.com/user-attachments/assets/3d520d52-e0d3-4b12-ab1e-7892f12f391a" />
+When logged in on your profile page, if you are a Reviewer you will see Drupal administration links at the top of the page like this:<br>
+<img width="615" height="319" alt="drupal header" src="https://github.com/user-attachments/assets/3d520d52-e0d3-4b12-ab1e-7892f12f391a" /><br>
 If you do not see the Content link, you do not have the Reviewer role. Email cfp@socallinuxexpo.org with your name and the email used for your login and KC or Ilan will fix your account.
 
 # Getting to the proposals
@@ -32,8 +32,8 @@ Getting started:
 * Before digging into individual talks, look over the Track to see if anything sticks out as in the wrong place.
 
 On each talk:
-* Choose a number of stars. Remember that 3 stars is the least-valuable vote since it’s neither a vote for nor a vote against. Use it sparingly.
-<img width="168" height="115" alt="stars" src="https://github.com/user-attachments/assets/979bb032-4481-47ff-b878-69f883502bdf" />
+* Choose a number of stars. Remember that 3 stars is the least-valuable vote since it’s neither a vote for nor a vote against. Use it sparingly.<br>
+<img width="168" height="115" alt="stars" src="https://github.com/user-attachments/assets/979bb032-4481-47ff-b878-69f883502bdf" /><br>
 * Take notes - if you have additional context or thoughts about the talk, write them down if it comes up in discussion later. If you know someone is a great speaker, that's useful context too.
 * If a talk seems like it should be moved to a different Topic, bring it up in #cfp or message KC on slack.
 * Pay close attention if there are notes in the Message to Reviewers section as the speaker specifically added that note for your benefit.
