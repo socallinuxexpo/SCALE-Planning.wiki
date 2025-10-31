@@ -46,3 +46,7 @@ On each talk:
 * We have an early and a late deadline this year (2025) so we're going to attempt to do early selections for very strong submissions in mid-November and then round out the schedule in December after the final deadline.
 * The track leads will fill in the slots to create a proposed schedule for the track (typically 5-7 talks + 2 reserve depending on the days).
 * The Program Committee will meet to review the proposed schedules and finalize selection before notifications to speakers.
+
+# Report Issues
+The website and CFP tool are all new as of August 2025 so you may encounter bugs or areas for improvement. You can report problems by opening an issue against `scale-drupal`: 
+https://github.com/socallinuxexpo/scale-drupal/issues
