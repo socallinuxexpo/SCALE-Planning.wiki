@@ -26,7 +26,7 @@ Go to https://www.socallinuxexpo.org/admin/content/votes
 
 Set the Event filter to `23x` (for 2026) and click Apply to see the current year submissions. You can also filter by Track, etc. 
 
-**Be sure to filter the Wvent to be the current year** (23x as of writing) and click Apply! It is easy to accidentally spend time reviewing old content.
+**Be sure to filter the event to be the current year** (23x as of writing) and click Apply! It is easy to accidentally spend time reviewing old content.
 
 Getting started:
 * Start with the Topic(s) you volunteered for on the SCaLE 23x Program gsheet. If you finish those you can review more sessions. More votes yield better opinions and better results. Also, people mis-categorize a lot so you can help catch talks that should be moved to a different Track.
