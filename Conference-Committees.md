@@ -1,7 +1,7 @@
 Much of the work of putting on SCaLE is broken down into committees each led by a chairperson. See below (soon) for a description of what each committee does. If you want to get involved, reach out to the chair of that committee.
 
 ### Technical Committee (Networking)
-Owen DeLong (Chair), David Lang, Rob Hernandez, Steve Bibayoff, Max Patera, Peter Low, Heather Stern, Jim Dennis
+Rob Hernandez (Chair), Owen DeLong, David Lang, Steve Bibayoff, Steven Sewell, Kyle Risse, Peter Low
 
 ### Infrastructure Committee (Online Services)
 Phil Dibowitz (Chair), Davide Cavalca, Bryan Wann, Marcin Sawicki, Naomi Reeves
