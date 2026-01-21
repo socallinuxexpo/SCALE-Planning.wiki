@@ -1,19 +1,18 @@
 Speakers - We'd appreciate if you upload the final form of your presentation slides to the SCaLE website. Here's how:
 
 1. Log in to the conference website: https://www.socallinuxexpo.org/user/ (using the same credentials you used for your CFP submission)
+<img width="570" height="501" alt="image" src="https://github.com/user-attachments/assets/39988209-f565-4ecb-9259-9051757f591a" />
 
 2. Once logged in, navigate to your presentation page (not your speaker page)
+<img width="397" height="355" alt="image" src="https://github.com/user-attachments/assets/f96f96ff-ed8f-4c0d-a6e7-ac3fba590b0c" />
 
 3. Click edit
+<img width="177" height="157" alt="image" src="https://github.com/user-attachments/assets/6e16dcda-e4f6-4c3d-91e8-db2a638a1d86" />
 
-![image](https://user-images.githubusercontent.com/739983/187796657-f7393a0e-8427-426b-bf95-a0599b5f39bf.png)
+4. Scroll down to Assets and Choose File / click Upload
+<img width="466" height="280" alt="image" src="https://github.com/user-attachments/assets/79c06d93-470c-4bf6-9f24-bbb9067bc4e1" />
 
-4. Scroll down and Choose File / click Upload
-
-![image](https://user-images.githubusercontent.com/739983/187797166-25c75e0a-7aa9-46af-8dde-eba6f45d3f8b.png)
-
-5. Hit save at the bottom of the page
-
-![image](https://user-images.githubusercontent.com/739983/187797189-6c0a4706-46f7-403f-b6f4-8b4c12df1647.png)
+5. Hit save at the top of the page
+<img width="258" height="110" alt="image" src="https://github.com/user-attachments/assets/05a7b76b-597f-4f1d-8009-dc9259a4240f" />
 
 **NOTE:** If you have issues with the upload you can email cfp@socallinuxexpo.org and we'll be happy to upload them for you.
