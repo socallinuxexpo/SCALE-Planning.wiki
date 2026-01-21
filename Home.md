@@ -1,5 +1,7 @@
 This is a collection of docs on running the conference and generally being involved.
 
+# [Speaker FAQ](https://github.com/socallinuxexpo/SCALE-Planning/wiki/Speaker-FAQ)
+
 # How-Tos
 
 * [How to contribute](https://github.com/socallinuxexpo/SCALE-Planning/wiki/How-to-contribute)
