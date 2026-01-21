@@ -1,77 +1,41 @@
-Thinking about submitting a talk proposal to SCaLE? You've come to the right place!
+Thinking about submitting a talk proposal to [SCaLE](https://www.socallinuxexpo.org/)? This document is a comprehensive resource for all future presenters.
 
-**I'm having trouble coming up with an idea or a proposal.**
+## 📋 General Information & Eligibility
+* **I’m having trouble coming up with an idea or a proposal.** Watch our [SCaLE 21x New Speaker Q&A video](https://www.youtube.com/watch?v=wAvD59BfJ2U) for advice. You can also view the [proposal slides here](https://bit.ly/scale-proposal).
+* **I’ve never presented before, is SCaLE right for me?** Yes! SCaLE is a volunteer-run conference that actively encourages new presenters from all backgrounds.
+* **Can I present virtually?** No. All presenters must be **in-person**; the conference does not support virtual speakers.
+* **Do I have a cost to attend?** Registration is **free** for all conference speakers. Note that travel and lodging expenses are generally not reimbursed.
+* **Do I need to register myself for the conference?** No. Accepted speakers are registered automatically using their speaker profile information.
 
-Watch our SCaLE 21x New Speaker Q&A video for some advice and ideas here: https://www.youtube.com/watch?v=wAvD59BfJ2U You can also view the slides here: https://bit.ly/scale-proposal
+## 📝 Submissions & Proposals
+* **Do I need a completed presentation to apply?** No. You only need a clear idea of your talk; finished slides are not required at the time of submission.
+* **How do I submit?** Use the [SCaLE CFP Tool](https://www.socallinuxexpo.org/scale/22x/cfp).
+* **What should my speaker bio look like?** Keep it under **1,000 characters**, write it in the **third person**, and focus on relevant experience.
+* **Do I need to include a photo?** It is not strictly required, but photos help with marketing and creating social media graphics to advertise your session.
+* **Can I submit more than one talk?** Yes, but the committee typically limits speakers to one or two talks to ensure a variety of voices.
+* **What track should I choose?** Use your best guess. The committee may move talks between tracks during selection. **Do not submit duplicate proposals** to multiple tracks.
+* **Can I have more than one speaker?** Yes. While more than two speakers is discouraged (except for panels), workshops are encouraged to have a primary speaker and 1–3 facilitators.
+* **Can I change speakers later?** Talks are accepted in combination with the specific speaker; changes require committee approval and are not guaranteed. Contact [cfp@socallinuxexpo.org](mailto:cfp@socallinuxexpo.org) immediately if needed.
+* **Can I talk about my commercial product?** SCaLE talks are not sales pitches. If your product is Open Source and technically relevant, it may be accepted. For purely commercial sessions, contact [sponsorship@socallinuxexpo.org](mailto:sponsorship@socallinuxexpo.org).
 
-**I’ve never presented before, is SCaLE right for me?**
+## ⏱️ Presentation Formats
+* **Standard Sessions:** **1 hour** total—typically 35–45 minutes of presentation followed by 10–15 minutes for Q&A.
+* **Workshops:** **2–4 hours** focused on hands-on practical experience. Please explicitly state if your proposal is a workshop, submit it in the Workshops track and include any attendee prerequisites in the abstract.
+* **Short Formats:** SCaLE also hosts **Lightning Talks** and **upSCaLE** talks, which are 5-minute sessions.
 
-Yes! We are very interested in new presenters. It's always been a big part of the conference and we know that it can be hard to get started. SCaLE is a volunteer run conference - our team, our audience and our speakers come from all areas of technology from seasoned professionals and industry luminaries to students, community members and people doing cool stuff with Open Source at home.
+## 🛠️ Technical Setup & Logistics
+* **What is the standard room setup?** Rooms include a digital projector with **HDMI input**, a speaker lapel microphone, and a handheld microphone for audience questions.
+* **What laptop should I use?** Speakers are expected to use their own laptops.
+* **Can I test my laptop?** Yes. Visit the **AV NOC** anytime during the conference to test your setup. Recommendations for resolution and refresh rates will be emailed before the event.
+* **Are presentations recorded?** Yes, most talks are **live-streamed and recorded** for the [SCaLE YouTube Channel](https://www.youtube.com/@socallinuxexpo).
+* **What format should my slides be in?** Please use an **open, non-proprietary format** with a **16:9 aspect ratio**.
+* **How is in-room Q&A handled?** A proctor will pass a handheld microphone to audience members to ensure the question is captured on the recording.
+* **What if I need accommodations?** Include notes in the "Message to Reviewers" section regarding unique equipment or mobility needs. This does not affect selection but helps the team prepare.
 
-**Are talks recorded or streamed?**
+## 📅 Scheduling & Selection
+* **I have constraints on which day I can present.** Note any limitations in the "Message to Reviewers".
+* **When will I be notified?** Selection notifications typically begin around **December 1st**.
 
-Yes, our talks are live streamed as well as recorded and posted to YouTube - you’ll find older talks at https://www.youtube.com/@socallinuxexpo
-
-**Are presenters live or virtual?**
-
-All presenters are live in-person, we do not have the capability to support virtual speakers.
-
-**Do I need a completed presentation to apply?**
-
-No, before you write your proposal, you should have in your head an idea of what talk you want to present. You don't have to have the slides or the full outline, but you should have a pretty clear idea of what you want to say.
-
-**How long should my talk be?**
-
-Normally, our talks are given a 1 hour time slot and you spend 35-45 minutes on the presentation with 10-15 minutes for Q&A. Workshops are given a 2-3 hour time slot.
-
-**Can I submit more than one talk?**
-
-Yes, we’ll review multiple submissions. We have had the same person give more than one talk, though we try to minimize this in order to get a variety of voices (particularly within the same track).
-
-**What track should I submit my talk to? It could fit more than one.**
-
-Just use your best guess on the fit. We may move talks around between tracks during selection. You can also make a note in the “Message to Reviewers” section that your talk could be catered to more than one track.
-
-**I may need some accommodations to give my talk effectively.**
-
-Please include notes in the “Message to Reviewers” section with details about what you need. We will not take this into account as part of selection, but if your talk is selected, we’ll reach out to you to ensure we can meet your needs.
-
-**Can I speak about my company’s product?**
-
-Is your product Open Source? Can people download it and try it at home? If so then it might be ok if there is interesting technical content for the audience, but please do not submit a talk that is just a sales pitch. If you’d like to speak about a purely commercial product, we do have Sponsor Sessions which are separate from the submitted talk tracks. We’d love to talk to you about becoming a sponsor and hosting your session there. That does not go through the CFP process, instead email [sponsorship@socallinuxexpo.org](mailto:sponsorship@socallinuxexpo.org) to discuss.
-
-**Can I propose a Hands-On Workshop?**
-
-Yes, you can submit an idea for a workshop through the CFP process. You should call out explicitly in the description that you plan this as a workshop. Workshops are typically 2-3 hours. Remember to include details about what prerequisites attendees would need to participate in your workshop effectively.
-
-**Can I have more than one speaker?**
-
-Yes, the tool allows you to add multiple speakers. Each one will need to create a login to the CFP tool in order to have a speaker profile. Generally more than 2 speakers doesn’t work well (unless this is a panel discussion) but submit your talk in the way that will best convey your message.
-
-**Can I change speakers later?**
-
-We accept talks in combination with the speaker giving them, so we do not guarantee that an accepted talk will be kept on the schedule with a speaker other than the one proposed. Reach out to us ([cfp@socallinuxexpo.org](mailto:cfp@socallinuxexpo.org)) as soon as you can if you need to make a change.
-
-**How is the talk Q&A handled in-room?**
-
-Each room has a proctor with a handheld microphone to pass to people asking questions (or repeat the question if necessary) which will help the speaker hear the question and also ensures the question is picked up on the recording.
-
-**What are the speaker laptop specifications, particularly the video resolution?**
-
-Our projectors have HDMI input. Some rooms have dongles but it’s best to bring what you need. We’ll email speakers before the conference with recommendations for the best resolution and refresh rate to work with the projectors. We also provide a station where you can test the AV setup with your laptop when you arrive.
-
-**I have constraints on which day I can give my talk, what should I do?**
-
-Please make a note about this in the “Message to Reviewers” section with your limitations. The CFP lists what day certain tracks take place if we know, but other tracks may move as we build the schedule. We’ll try to accommodate you if possible.
-
-**Notifications and Reserve Speakers**
-
-We plan to send selection notifications starting December 1, 2024. We will notify everyone whether they are selected or not. We may also ask if you’re willing to be a Reserve speaker. Cancellations do happen and we generally have more great talks than we have space for, so we will ask some speakers if they’re willing to be available to give their talk if a slot opens up.
-
-**How do I submit my talk?**
-
-Start here: https://www.socallinuxexpo.org/scale/22x/cfp
 
 **Need more help or having trouble with the CFP tool?**
-
 You can email the team at [cfp@socallinuxexpo.org](mailto:cfp@socallinuxexpo.org)
