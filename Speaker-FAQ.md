@@ -9,7 +9,7 @@ Thinking about submitting a talk proposal to [SCaLE](https://www.socallinuxexpo.
 
 ## 📝 Submissions & Proposals
 * **Do I need a completed presentation to apply?** No. You only need a clear idea of your talk; finished slides are not required at the time of submission.
-* **How do I submit?** Use the [SCaLE CFP Tool](https://www.socallinuxexpo.org/scale/22x/cfp).
+* **How do I submit?** Use the [SCaLE CFP Tool](https://www.socallinuxexpo.org/scale/23x/cfp).
 * **What should my speaker bio look like?** Keep it under **1,000 characters**, write it in the **third person**, and focus on relevant experience.
 * **Do I need to include a photo?** It is not strictly required, but photos help with marketing and creating social media graphics to advertise your session.
 * **Can I submit more than one talk?** Yes, but the committee typically limits speakers to one or two talks to ensure a variety of voices.
