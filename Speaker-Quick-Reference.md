@@ -1,5 +1,8 @@
 # SCaLE 23x Speaker Quick Reference
 
+* [SCaLE Schedule](https://www.socallinuxexpo.org/scale/23x/schedule)
+* [SCaLE Guidebook App (mobile schedule)](https://builder.guidebook.com/g/#/guides/scale23x/download-app)
+
 ## Room Proctors
 
 Every room has a proctor to help you! They will:
