@@ -3,7 +3,7 @@ This is a collection of docs on running the conference and generally being invol
 # FAQs
   * [Speaker FAQ](https://github.com/socallinuxexpo/SCALE-Planning/wiki/Speaker-FAQ)
   * [Speaker Quick Reference](https://github.com/socallinuxexpo/SCALE-Planning/wiki/Speaker-Quick-Reference)
-  * [Room Proctor Guidance]()
+  * [Room Proctor Guidance](https://github.com/socallinuxexpo/SCALE-Planning/wiki/Room-Proctor-Guidance)
 
 # How-Tos
 
