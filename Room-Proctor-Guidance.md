@@ -12,13 +12,21 @@ Your job as room proctor is to ensure the talk goes well for both the speaker an
 * et the schedule on the Guidebook app (https://builder.guidebook.com/g/#/guides/scale23x/download-app) or in the program booklet.
 
 ## Help Me!
-* For AV help - Call on the radio or wave at the camera for immediate attention. You can ask questions and report issues in #av on slack.
+* For AV help - Call on the radio (channel 1) or wave at the camera for immediate attention. You can ask questions and report issues in #av on slack.
 * For General help - ask in #room_monitors on slack for help
 * For Safety issues - report all safety or conduct issues to the safety team. Even if no action is taken we need to keep records in case there are incidents in the future.
     * Code of Conduct - [https://www.socallinuxexpo.org/scale/23x/code-conduct](https://www.socallinuxexpo.org/scale/23x/code-conduct)
     * SCALE Emergency Response Team - (877) 831-2569x55
     * Pasadena Police Department - 911      (Non-Emergency) - (626) 744-4501
-
+### Using the Radio
+1 Step outside the room to radio when the talk is in progress 
+1 Hold down the button for 2 seconds before talking
+1 Clearly explain the problem, the room number, and any extra details
+1 Wait for confirmation that the report has been received 
+1 Refrain from multiple reports until after A/V has attempted resolution. A/V tracks issues, and will attempt resolution preferring the least disruptive route.
+### Microphone Tips
+* Each bar on the battery indicator is good for 8 hours.
+* Hold the handheld microphone 1-2 inches from your mouth, pointed directly at your mouth. If it is held too far or too low it won't work.
 
 ## Starting your shift
 * Meet Phillip Banks at the Registration Desk
