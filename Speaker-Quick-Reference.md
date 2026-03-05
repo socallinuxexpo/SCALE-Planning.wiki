@@ -51,7 +51,7 @@ For Best Recording Quality:
 
 Want to test your laptop and audio ahead of your presentation? Come by A/V room in room 204 and our A/V team can assist you with a dry run.
 
-You’re also welcome to use the Speaker Lounge nearby in room 215 of the conference center building. 
+You’re also welcome to use the Speaker Lounge nearby in room 205 of the conference center building. 
 
 
 ### What to Bring:
