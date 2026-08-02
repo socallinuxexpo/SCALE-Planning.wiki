@@ -13,6 +13,7 @@ This is a collection of docs on running the conference and generally being invol
 * [Mailman Admin Notes](https://github.com/socallinuxexpo/SCALE-Planning/wiki/Mailman-Admin-Notes)
 * [How to upload presentation slides](https://github.com/socallinuxexpo/SCALE-Planning/wiki/Upload-Presentation-Slides)
 * [Posting Talk Videos](https://github.com/socallinuxexpo/SCALE-Planning/wiki/Posting-Talk-Videos)
+* [Setup for a new SCaLE CfP](https://github.com/socallinuxexpo/SCALE-Planning/wiki/Setup-for-a-new-SCaLE-CfP)
 
 # Communication
 In good Linux tradition, most SCaLE coordination happens on mailing lists but there are other ways to engage with the conference as well. This is a non-comprehensive list.
