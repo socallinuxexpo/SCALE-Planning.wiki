@@ -52,3 +52,13 @@ You need admin level access to SCaLE Drupal for this stuff.
     * (Ilan) create a new LinkedIn event for 24x (https://www.linkedin.com/events/scale24x7489505762394812417/)
     * Update the footer images on the site to link to the new events (https://www.socallinuxexpo.org/admin/content/block/1?destination=/node/28004)
     * (PhilD) needs to create the new Guidebook link for 24x and subsequently the site footer will need to be updated with that as well.
+8. Other basic pages
+    * There are several important pages currently per-event so you need to create new ones for 24x (basic page content type). Copying from the previous page is fine for a start.
+    * About SCaLE - copypasta
+        * https://www.socallinuxexpo.org/scale/24x/about-scale
+    * Code of Conduct - Check with the SCALE Emergency Response Team if any updates are needed.
+        * https://www.socallinuxexpo.org/scale/24x/code-conduct
+    * Contact Us - see https://github.com/socallinuxexpo/scale-drupal/issues/291
+        * https://www.socallinuxexpo.org/scale/24x/contact-us
+    * Policies - copypasta. currently has a copy of the speaker agreement that also lives at `scale-drupal/blob/master/httpdocs/sites/all/modules/custom/features/scale_speaker/scale_speaker.features.field_instance.inc` which is unfortunate. See https://github.com/socallinuxexpo/scale-drupal/issues/290
+        * https://www.socallinuxexpo.org/scale/24x/policies
