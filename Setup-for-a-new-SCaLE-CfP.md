@@ -58,7 +58,10 @@ You need admin level access to SCaLE Drupal for this stuff.
         * https://www.socallinuxexpo.org/scale/24x/about-scale
     * Code of Conduct - Check with the SCALE Emergency Response Team if any updates are needed.
         * https://www.socallinuxexpo.org/scale/24x/code-conduct
-    * Contact Us - see https://github.com/socallinuxexpo/scale-drupal/issues/291
+    * Contact Us - Check with #chairs if updates are needed.
         * https://www.socallinuxexpo.org/scale/24x/contact-us
-    * Policies - copypasta. currently has a copy of the speaker agreement that also lives at `scale-drupal/blob/master/httpdocs/sites/all/modules/custom/features/scale_speaker/scale_speaker.features.field_instance.inc` which is unfortunate. See https://github.com/socallinuxexpo/scale-drupal/issues/290
+    * Policies - copypasta
         * https://www.socallinuxexpo.org/scale/24x/policies
+    * Speaker Agreement - copypasta
+        * https://www.socallinuxexpo.org/scale/24x/speaker-agreement
+    * Make sure the footer links are updated with these pages on the 24x site.
