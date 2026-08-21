@@ -24,12 +24,12 @@ If you do not see the Content link, you do not have the Reviewer role. Email cfp
 
 Go to https://www.socallinuxexpo.org/admin/content/votes
 
-Set the Event filter to `23x` (for 2026) and click Apply to see the current year submissions. You can also filter by Track, etc. 
+Set the Event filter to `24x` (for 2027) and click Apply to see the current year submissions. You can also filter by Track, etc. 
 
-**Be sure to filter the event to be the current year** (23x as of writing) and click Apply! It is easy to accidentally spend time reviewing old content.
+**Be sure to filter the event to be the current year** (24x as of writing) and click Apply! It is easy to accidentally spend time reviewing old content.
 
 Getting started:
-* Start with the Topic(s) you volunteered for on the SCaLE 23x Program gsheet. If you finish those you can review more sessions. More votes yield better opinions and better results. Also, people mis-categorize a lot so you can help catch talks that should be moved to a different Track.
+* Start with the Topic(s) you volunteered for on the SCaLE 24x Program gsheet. If you finish those you can review more sessions. More votes yield better opinions and better results. Also, people mis-categorize a lot so you can help catch talks that should be moved to a different Track.
 * Sort or filter the talk list by Track and try to review one Topic at a time as the talks will be similar.
 * Before digging into individual talks, look over the Track to see if anything sticks out as in the wrong place.
 
@@ -43,7 +43,7 @@ On each talk:
 # Making the schedule
 
 * After everyone on the Program Committee has had time to vote for individual talks, we will start to solidify the schedule which determines how many slots are available for each track.
-* We have an early and a late deadline this year (2025) so we're going to attempt to do early selections for very strong submissions in mid-November and then round out the schedule in December after the final deadline.
+* If a submission is exceptionally strong, so strong you think we should accept it early, make a comment indicating why you think so and message `kcb` on slack about it.
 * The track leads will fill in the slots to create a proposed schedule for the track (typically 5-7 talks + 2 reserve depending on the days).
 * The Program Committee will meet to review the proposed schedules and finalize selection before notifications to speakers.
 
