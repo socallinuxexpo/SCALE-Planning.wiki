@@ -1,7 +1,8 @@
-# SCaLE 23x Speaker Quick Reference
+# SCaLE 24x Speaker Quick Reference
 
 * [SCaLE Schedule](https://www.socallinuxexpo.org/scale/23x/schedule)
 * [SCaLE Guidebook App (mobile schedule)](https://builder.guidebook.com/g/#/guides/scale23x/download-app)
+* [SCaLE Speaker Agreement](https://www.socallinuxexpo.org/scale/24x/speaker-agreement)
 
 ## Room Proctors
 
@@ -21,6 +22,9 @@ What's Provided in Your Room:
 * Wireless microphone (lavalier or handheld)
 * Audio cable for laptop sound
 * HDMI input
+
+The Magic Button:
+On the podium is a little black button. If you've connected your laptop and the projector doesn't seem to be displaying properly, **press the magic button** once. It will do a few automated steps that resolve many projector issues.
 
 Display Settings (Important!):
 * Slides format: 16:9 aspect ratio
@@ -43,7 +47,7 @@ For Best Recording Quality:
 * Pasadena Police (Non-Emergency): (626) 744-4501
 
 ## General Questions:
-* Ask any volunteer with a STAFF badge
+* Ask any volunteer with a STAFF badge or SCaLE Jersey
 * Email cfp@socallinuxexpo.org
 * Visit the registration desk
 
