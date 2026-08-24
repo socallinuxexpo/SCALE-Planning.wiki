@@ -15,7 +15,7 @@ Your job as room proctor is to ensure the talk goes well for both the speaker an
 * For AV help - Call on the radio (channel 1) or wave at the camera for immediate attention. You can ask questions and report issues in #av on slack.
 * For General help - ask in #room_monitors on slack for help
 * For Safety issues - report all safety or conduct issues to the safety team. Even if no action is taken we need to keep records in case there are incidents in the future.
-    * Code of Conduct - [https://www.socallinuxexpo.org/scale/23x/code-conduct](https://www.socallinuxexpo.org/scale/23x/code-conduct)
+    * Code of Conduct - [https://www.socallinuxexpo.org/scale/24x/code-conduct](https://www.socallinuxexpo.org/scale/24x/code-conduct)
     * SCALE Emergency Response Team - (877) 831-2569x55
     * Pasadena Police Department - 911      (Non-Emergency) - (626) 744-4501
 ### Using the Radio
@@ -68,7 +68,7 @@ Your job as room proctor is to ensure the talk goes well for both the speaker an
 * Announce the speaker.  Example text below.
     * End the announcement by applauding, so that the audience claps too, to welcome the speaker.
 
-_Welcome to the [name of track] at SCALE 23! Your safety and comfort is important to us. If you feel unsafe at any time please call our safety number posted around the venue._
+_Welcome to the [name of track] at SCaLE 24! Your safety and comfort is important to us. If you feel unsafe at any time please call our safety number posted around the venue._
 _Our next talk is [name of talk], presented by [speaker name(s)]. [speaker name] is a [job title/project role] for [organization/project]. We will take questions at the end of the presentation.  Please welcome them {applaud}_
 
 
