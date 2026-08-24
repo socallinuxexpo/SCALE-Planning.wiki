@@ -1,4 +1,4 @@
-# SCaLE 23x - Room Proctor Guidance
+# SCaLE 24x - Room Proctor Guidance
 
 This document explains the duties of a room proctor at SCaLE.
 
@@ -9,7 +9,7 @@ Your job as room proctor is to ensure the talk goes well for both the speaker an
 * You’re expected to be in the room to help the speakers at all times.
 * You should be on slack (https://scale-conf.slack.com/).
 * You should have a radio for immediate communication to A/V.
-* et the schedule on the Guidebook app (https://builder.guidebook.com/g/#/guides/scale23x/download-app) or in the program booklet.
+* Get the schedule on the Guidebook app (link TBD).
 
 ## Help Me!
 * For AV help - Call on the radio (channel 1) or wave at the camera for immediate attention. You can ask questions and report issues in #av on slack.
@@ -19,11 +19,11 @@ Your job as room proctor is to ensure the talk goes well for both the speaker an
     * SCALE Emergency Response Team - (877) 831-2569x55
     * Pasadena Police Department - 911      (Non-Emergency) - (626) 744-4501
 ### Using the Radio
-1 Step outside the room to radio when the talk is in progress 
-1 Hold down the button for 2 seconds before talking
-1 Clearly explain the problem, the room number, and any extra details
-1 Wait for confirmation that the report has been received 
-1 Refrain from multiple reports until after A/V has attempted resolution. A/V tracks issues, and will attempt resolution preferring the least disruptive route.
+1. Step outside the room to radio when the talk is in progress 
+1. Hold down the button for 2 seconds before talking
+1. Clearly explain the problem, the room number, and any extra details
+1. Wait for confirmation that the report has been received 
+1. Refrain from multiple reports until after A/V has attempted resolution. A/V tracks issues, and will attempt resolution preferring the least disruptive route.
 ### Microphone Tips
 * Each bar on the battery indicator is good for 8 hours.
 * Hold the handheld microphone 1-2 inches from your mouth, pointed directly at your mouth. If it is held too far or too low it won't work.
