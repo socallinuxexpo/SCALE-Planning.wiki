@@ -36,8 +36,8 @@ Getting started:
 On each talk:
 * Choose a number of stars. Remember that 3 stars is the least-valuable vote since it’s neither a vote for nor a vote against. Use it sparingly.<br>
 <img width="168" height="115" alt="stars" src="https://github.com/user-attachments/assets/979bb032-4481-47ff-b878-69f883502bdf" /><br>
-* Take notes - if you have additional context or thoughts about the talk, write them down if it comes up in discussion later. If you know someone is a great speaker, that's useful context too.
-* If a talk seems like it should be moved to a different Topic, bring it up in #cfp or message KC on slack.
+* Take notes - You can add comments to a talk using the "Add new comment" box. If you know someone is a great speaker, that's useful context too.
+* If a talk seems like it should be moved to a different Topic, we have a new "Track Suggestions" feature in the tool where you can suggest moving it to another track. Try it out.
 * Pay close attention if there are notes in the Message to Reviewers section as the speaker specifically added that note for your benefit.
 
 # Making the schedule
