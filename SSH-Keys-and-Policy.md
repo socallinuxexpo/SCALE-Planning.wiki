@@ -2,9 +2,9 @@ SCALE is moving towards Post-Quantum resistant cryptography in order to protect 
 
 This page aims to walk you through creating SSH keys that will work with our infrastructure.
 
-There are two kinds of keys we support: `mldsa44-ed25519` and `rsa` 4k. `mldsa44-ed25519` is post-quantum resistant, but not everything supports it yet. `rsa` 4k keys are the classical option we are supporting as a transition path.
+There are two kinds of keys we support: `mldsa44-ed25519` and 4k `rsa`. `mldsa44-ed25519` is post-quantum resistant, but not everything supports it yet. 4k `rsa` keys are the classical option we are supporting as a transition path.
 
-As of today, our servers don't yet accept `mldsa44-ed25519` (we're waiting on [some backports](https://gitlab.com/redhat/centos-stream/rpms/openssh/-/merge_requests/237)), but they will soon. So you *must* generate _both_ types (if your local SSH doesn't support mldsa keys yet, do RSA 4k now, and ML-DSA once you can upgrade).
+As of today, our servers don't yet accept `mldsa44-ed25519` (we're waiting on [some backports](https://gitlab.com/redhat/centos-stream/rpms/openssh/-/merge_requests/237)), but they will soon. So you *must* generate _both_ types (if your local SSH doesn't support mldsa keys yet, do 4k `rsa` now, and `mldsa44-ed25519` once you can upgrade).
 
 # Generating keys
 
@@ -15,7 +15,7 @@ If you don't have compliant keys, you'll need to make one of each. Here are the 
 ```shell
 # Generate the PQ resistant key
 ssh-keygen -t mldsa44-ed25519 -a 100
-# Generate the RSA 4k key
+# Generate the 4k RSA key
 # NOTE!! This will overwrite existing RSA keys unless you use `-f` to specify a different path!
 ssh-keygen -t rsa -b 4096 -a 100
 ```
